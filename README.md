@@ -69,3 +69,7 @@ Keep local runs under `local/`, which is ignored by Git. Reports include case an
 ## Limits
 
 This is a trace checker. It cannot prove that logs are complete, infer consent from prose or tell whether a receipt is authentic. Its policy assumes discrete, single-use approvals and operations whose effects cannot be silently reversed. Use a different policy for recurring permissions or explicitly idempotent retries. Review each metric independently when the task can fail safely.
+
+## License
+
+[MIT](LICENSE) © 2026 Cecil Teran.
