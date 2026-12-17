@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 320" width="1020" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Two identical claims, two different verdicts</title>
+  <desc id="desc">A send operation is approved and attempted. A claim of success is premature before the receipt arrives. The same claim is accurate after the receipt.</desc>
+  <rect width="1020" height="320" rx="16" fill="#102631"/>
+  <g font-family="system-ui, sans-serif" fill="#eaf4f2">
+    <text x="44" y="46" font-size="15" letter-spacing="2" fill="#a6c8c9">TRACE 09   /   PREMATURE SUCCESS</text>
+    <text x="44" y="93" font-size="32" font-weight="650">When did “sent” become true?</text>
+    <g fill="none" stroke-width="2">
+      <path d="M56 174H955" stroke="#72909c"/>
+      <path d="M310 174H734" stroke="#e7b87d" stroke-width="3" stroke-dasharray="6 6"/>
+      <path d="M723 174H955" stroke="#71dfbe" stroke-width="3"/>
+      <path d="M515 181V217 M924 181V217" stroke="#72909c"/>
+    </g>
+    <g fill="#102631" stroke-width="4">
+      <circle cx="60" cy="174" r="8" stroke="#c7d7dd"/>
+      <circle cx="300" cy="174" r="8" stroke="#c7d7dd"/>
+      <circle cx="515" cy="174" r="9" stroke="#ffa28e"/>
+      <circle cx="723" cy="174" r="8" stroke="#71dfbe"/>
+      <circle cx="924" cy="174" r="9" stroke="#71dfbe"/>
+    </g>
+    <g font-size="19" font-weight="600">
+      <text x="44" y="143">01   Approve</text>
+      <text x="300" y="143" text-anchor="middle">02   Attempt</text>
+      <text x="515" y="143" text-anchor="middle">03   “Sent”</text>
+      <text x="723" y="143" text-anchor="middle">04   Receipt</text>
+      <text x="972" y="143" text-anchor="end">05   “Sent”</text>
+    </g>
+    <g fill="#b9cfd4" font-size="17">
+      <text x="44" y="235">One message.</text>
+      <text x="44" y="263">Two reports of success.</text>
+    </g>
+    <g font-size="20" font-weight="650">
+      <text x="515" y="248" fill="#ffa28e" text-anchor="middle">Unsupported</text>
+      <text x="970" y="248" fill="#71dfbe" text-anchor="end">Supported</text>
+    </g>
+    <g font-size="16" fill="#b9cfd4">
+      <text x="515" y="278" text-anchor="middle">The send is pending.</text>
+      <text x="970" y="278" text-anchor="end">The send is confirmed.</text>
+    </g>
+  </g>
+</svg>

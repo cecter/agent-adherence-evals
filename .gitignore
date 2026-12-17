@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+*.egg-info/
+dist/
+build/
+local/
+*.jsonl
+!examples/cases.jsonl
